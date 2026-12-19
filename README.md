@@ -65,7 +65,7 @@ All 9 wallpapers and 6 companion intro animations are original works created spe
 
 ---
 
-*Designed with love by Daniel Kunk in Fort Collins.*
+*Designed with love by Daniel Kunk in Colorado.*
 
 ## License
 
