@@ -1,0 +1,39 @@
+# Black Moss: Japanese linocut & sumi-ink OLED theme in deep forest moss,
+# lichen green, dried ochre, rusty orange, and ember red — no blues, no whites.
+
+mode = "dark"
+
+accent = "#8fb874"
+selection = "#1b3022"
+selection_background = "#2b4031"
+selection_foreground = "#a8bc9e"
+muted = "#435c46"
+
+background = "#0d110e"
+dark_background = "#0a0e0b"
+darker_background = "#060807"
+lighter_background = "#131d16"
+
+foreground = "#a8bc9e"
+dark_foreground = "#6e876c"
+light_foreground = "#b0c3a4"
+bright_foreground = "#b8caa8"
+
+hyprland_active_border = "rgba(8fb874ee) rgba(c46a3aee) 45deg"
+hyprland_inactive_border = "rgba(2b4031cc)"
+
+red = "#a83e36"
+yellow = "#b58e4c"
+orange = "#c46a3a"
+green = "#8fb874"
+cyan = "#6e9e68"
+blue = "#6e876c"
+magenta = "#c46a3a"
+brown = "#7a4d2e"
+
+bright_red = "#c95348"
+bright_yellow = "#cca55e"
+bright_green = "#a4cc88"
+bright_cyan = "#85b37e"
+bright_blue = "#88a484"
+bright_magenta = "#d67f4e"
